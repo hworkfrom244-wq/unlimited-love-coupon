@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Unlimited Love Coupon ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #ff4e8a, #ff8ccf);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #fff;
+      text-align: center;
+    }
+    .card {
+      background: #fff;
+      color: #333;
+      padding: 25px;
+      border-radius: 16px;
+      width: 90%;
+      max-width: 360px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+    h1 {
+      color: #ff2f92;
+      margin-bottom: 10px;
+    }
+    input {
+      width: 90%;
+      padding: 10px;
+      font-size: 16px;
+      margin-top: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background: #ff2f92;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e0247f;
+    }
+    .coupon {
+      margin-top: 20px;
+      padding: 15px;
+      border-radius: 12px;
+      background: #ffe6f2;
+      display: none;
+    }
+    .heart {
+      font-size: 40px;
+      animation: pulse 1s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Unlimited Love Coupon ❤️</h1>
+  <p>Enter your name & unlock on 14 Feb 💝</p>
+
+  <input type="text" id="nameInput" placeholder="Enter your name">
+  <br>
+  <button onclick="openCoupon()">Open Coupon</button>
+
+  <div class="coupon" id="coupon">
+    <div class="heart">❤️</div>
+    <h2 id="showName"></h2>
+    <p>This coupon gives you:</p>
+    <p><strong>Unlimited Love, Care & Hugs 💕</strong></p>
+    <p>Valid only on <b>14 February</b> 😘</p>
+  </div>
+</div>
+
+<script>
+  function openCoupon() {
+    const name = document.getElementById("nameInput").value;
+    if (name.trim() === "") {
+      alert("Please enter your name");
+      return;
+    }
+    document.getElementById("showName").innerText = "For " + name;
+    document.getElementById("coupon").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
